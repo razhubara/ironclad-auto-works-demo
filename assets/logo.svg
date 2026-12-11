@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ironclad Auto Works">
+  <!-- A hex nut: the brand mark. -->
+  <path d="M32 3 57 17.5v29L32 61 7 46.5v-29Z" fill="#16181b" stroke="#ff5a1f" stroke-width="3"/>
+  <circle cx="32" cy="32" r="12.5" fill="none" stroke="#f2efe9" stroke-width="3"/>
+  <path d="M32 19.5v25M19.5 32h25" stroke="#ff5a1f" stroke-width="3" stroke-linecap="square"/>
+</svg>

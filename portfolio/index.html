@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Website design for independent auto repair shops · Portfolio</title>
+  <meta name="description" content="A website design concept for independent auto repair shops: Ironclad Auto Works, a fictional shop.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink: #121416; --paper: #faf8f4; --bone: #f2efe9; --line: #ddd7cc; --muted: #5d636a; --accent: #ff5a1f; --accent-ink: #c73d0b; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.05rem/1.6 "IBM Plex Sans", "Segoe UI", system-ui, sans-serif; }
+    img { max-width: 100%; display: block; height: auto; }
+    a { color: var(--accent-ink); }
+    .wrap { width: min(100% - 40px, 1080px); margin-inline: auto; }
+    .mono { font: 500 .75rem/1.4 "IBM Plex Mono", ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; }
+    h1, h2 { font-family: "Archivo", "Arial Narrow", sans-serif; font-stretch: 125%; font-weight: 800; line-height: 1.05; letter-spacing: -.01em; margin: 0 0 .5em; }
+    h1 { font-size: clamp(2.1rem, 5vw, 3.6rem); max-width: 20ch; }
+    h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); }
+    header { padding: 56px 0 28px; }
+    .kicker { color: var(--accent-ink); margin-bottom: 14px; }
+    .lead { font-size: 1.2rem; color: #33373c; max-width: 44rem; }
+    .notice { background: var(--bone); border-inline-start: 4px solid var(--accent); padding: 14px 18px; margin: 26px 0; max-width: 46rem; }
+    .notice strong { display: block; }
+    .btn { display: inline-flex; align-items: center; min-height: 48px; padding: 12px 22px; border-radius: 4px; background: var(--accent); color: #140802; font-weight: 600; text-decoration: none; }
+    .btn.ghost { background: transparent; border: 2px solid var(--ink); color: var(--ink); }
+    .row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    section { padding: 48px 0; border-top: 1px solid var(--line); }
+    .shot { margin: 0 0 18px; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: #fff; box-shadow: 0 10px 30px rgba(18, 20, 22, .08); }
+    figcaption { padding: 10px 14px; font-size: .9rem; color: var(--muted); border-top: 1px solid var(--line); }
+    .phones { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+    .phones .shot { border-radius: 18px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; }
+    .features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 32px; padding: 0; list-style: none; }
+    .features li { padding: 14px 0; border-bottom: 1px solid var(--line); }
+    .features b { display: block; }
+    .cta { background: var(--ink); color: var(--bone); border-radius: 8px; padding: clamp(24px, 4vw, 44px); }
+    .cta a.btn { margin-top: 8px; }
+    footer { padding: 32px 0 56px; color: var(--muted); font-size: .88rem; }
+    @media (max-width: 760px) { .phones { grid-template-columns: repeat(2, minmax(0, 1fr)); } .grid-2, .features { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <p class="kicker mono">Website design for independent auto repair shops</p>
+    <h1>A concept site, to show the kind of work I do.</h1>
+    <p class="lead">I build mobile-first websites for independent repair shops: easy to read on a phone, a tap-to-call button always in reach, and a simple way to ask for an estimate. Here is a complete example.</p>
+    <div class="notice">
+      <strong>This is a concept project, not a client.</strong>
+      Ironclad Auto Works is a fictional shop I invented for this design. Its name, phone number, address, story and reviews are made up and labeled as such. No results or customer outcomes are claimed.
+    </div>
+    <div class="row">
+      <a class="btn" href="../">Open the live demo</a>
+      <a class="btn ghost" href="#phone">See it on a phone</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap" aria-labelledby="desktop-h">
+      <p class="kicker mono">On a computer</p>
+      <h2 id="desktop-h">Ironclad Auto Works, desktop</h2>
+      <figure class="shot"><img src="shots/desktop-hero.jpg" alt="Desktop homepage: headline, call and estimate buttons over a photo of a car on a lift" width="1440" height="900" loading="lazy"><figcaption>The first screen: what the shop does, and two clear ways to get in touch.</figcaption></figure>
+      <div class="grid-2">
+        <figure class="shot"><img src="shots/desktop-services.jpg" alt="Services section with eight numbered services" loading="lazy"><figcaption>Services explained in plain English.</figcaption></figure>
+        <figure class="shot"><img src="shots/desktop-why.jpg" alt="Why choose us section with four reasons" loading="lazy"><figcaption>Reasons to trust the shop, without hype.</figcaption></figure>
+        <figure class="shot"><img src="shots/desktop-process.jpg" alt="Four-step service process" loading="lazy"><figcaption>How getting a repair works, step by step.</figcaption></figure>
+        <figure class="shot"><img src="shots/desktop-estimate.jpg" alt="Estimate request form next to the shop phone number" loading="lazy"><figcaption>An estimate request form beside the phone number.</figcaption></figure>
+      </div>
+      <p><a href="shots/desktop-full-page.jpg">See the whole page as one image</a></p>
+    </section>
+
+    <section class="wrap" id="phone" aria-labelledby="phone-h">
+      <p class="kicker mono">On a phone</p>
+      <h2 id="phone-h">Built for the phone first</h2>
+      <p>Most people look for a mechanic on their phone, so the phone version gets as much care as the desktop one.</p>
+      <div class="phones">
+        <figure class="shot"><img src="shots/mobile-hero.jpg" alt="Phone homepage with large call and estimate buttons" loading="lazy"><figcaption>First screen</figcaption></figure>
+        <figure class="shot"><img src="shots/mobile-services.jpg" alt="Phone services list with the call bar at the bottom" loading="lazy"><figcaption>Call bar always in reach</figcaption></figure>
+        <figure class="shot"><img src="shots/mobile-menu.jpg" alt="Phone menu open" loading="lazy"><figcaption>Simple menu</figcaption></figure>
+        <figure class="shot"><img src="shots/mobile-form-done.jpg" alt="Phone estimate form after sending" loading="lazy"><figcaption>Estimate request</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="features-h">
+      <p class="kicker mono">What's in it</p>
+      <h2 id="features-h">Key features</h2>
+      <ul class="features">
+        <li><b>Tap-to-call everywhere</b>A call button in the header, the hero and a bar that follows you on phones.</li>
+        <li><b>Estimate requests</b>A short form: name, phone, vehicle and what's wrong.</li>
+        <li><b>Services in plain English</b>What each service covers, so customers know you do the work they need.</li>
+        <li><b>Trust without hype</b>Written estimates, inspection photos, warranty and process, stated clearly.</li>
+        <li><b>Hours and location</b>Easy to find on every screen size.</li>
+        <li><b>Fast and accessible</b>No heavy plugins; readable text, labeled forms, keyboard-friendly, and gentle motion that respects accessibility settings.</li>
+      </ul>
+    </section>
+
+    <section class="wrap" aria-labelledby="next-h">
+      <div class="cta">
+        <h2 id="next-h">Want to see your own shop like this?</h2>
+        <p>I'll make you a free one-page mockup of your homepage on a phone, with your shop's name, services and number. No cost and no obligation: just reply to my email.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    Ironclad Auto Works is fictional; this page presents a design concept. Photography in the demo: Unsplash (Unsplash License).
+  </footer>
+</body>
+</html>
